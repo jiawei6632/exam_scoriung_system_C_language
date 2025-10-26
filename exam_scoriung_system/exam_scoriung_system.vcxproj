@@ -137,6 +137,14 @@
     <Text Include="teacher.txt" />
     <Text Include="timeTable.txt" />
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="calculation.h" />
+    <ClInclude Include="course.h" />
+    <ClInclude Include="exam_scoring_system.h" />
+    <ClInclude Include="student.h" />
+    <ClInclude Include="teacher.h" />
+    <ClInclude Include="timeTable.h" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
